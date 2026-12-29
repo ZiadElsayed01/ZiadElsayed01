@@ -120,17 +120,6 @@ Skills: `Next.js (App Router)` `React.js` `TypeScript` `Tailwind CSS` `Shadcn UI
 
 ---
 
-### 🌐 SavvyHost
-
-**Frontend Developer** · *Part-time*  
-**SavvyHost** • July 2025 – October 2025  
-
-- Optimized client websites with Next.js rendering strategies (SSR, CSR, ISR) for better performance and SEO, and built interactive dashboards for data visualization and content management.
-
-Skills: `Next.js` `SSR / ISR` `React.js` `TypeScript` `Tailwind CSS` `Interactive Dashboards` `SEO`
-
----
-
 ### 🏫 Route Academy
 
 <img align="left" height="120px" width="120px" alt="Route Academy" src="https://raw.githubusercontent.com/ZiadElsayed01/Portfolio/main/client/src/assets/route.png"/>
